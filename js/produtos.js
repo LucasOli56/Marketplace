@@ -1,5 +1,5 @@
 /* ============================================
-   ELETRIVOLT - GERENCIAMENTO DE PRODUTOS
+   ELETRO STORE - GERENCIAMENTO DE PRODUTOS
    ============================================ */
 
 // Base de dados de produtos (para demonstração)
@@ -387,7 +387,7 @@ function renderizarProdutos(container, produtos, colunasGrid = 4) {
               </p>
             </div>
           </div>
-          <button class="btn btn-primary w-100" onclick="event.stopPropagation(); adicionarAoCarrinho(${produto.id}, '${produto.nome}', ${produto.preco}, '${produto.imagem}')">
+          <button class="btn btn-primary w-100"  onclick="event.stopPropagation(); adicionarAoCarrinho(${produto.id}, '${produto.nome}', ${produto.preco}, '${produto.imagem}')">
             Adicionar ao Carrinho
           </button>
         </div>

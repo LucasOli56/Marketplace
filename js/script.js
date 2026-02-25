@@ -1,5 +1,5 @@
 /* ============================================
-   ELETRIVOLT - JAVASCRIPT PRINCIPAL
+   ELETRO STORE - JAVASCRIPT PRINCIPAL
    ============================================ */
 
 // ============================================
@@ -7,7 +7,7 @@
 // ============================================
 
 const config = {
-  apiUrl: 'https://api.eletrivolt.com',
+  apiUrl: 'https://api.eletrostore.com',
   currency: 'BRL',
   currencySymbol: 'R$'
 };

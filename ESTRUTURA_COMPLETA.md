@@ -1,4 +1,4 @@
-# 📦 ESTRUTURA COMPLETA - ELETRIVOLT MARKETPLACE
+# 📦 ESTRUTURA COMPLETA - ELETRO STORE MARKETPLACE
 
 ## 📄 PÁGINAS HTML (8 no total)
 
@@ -68,7 +68,7 @@
 - Termos de aceitar
 
 ### ℹ️ sobre.html - SOBRE A EMPRESA
-**Descrição**: Informações sobre a Eletrivolt
+**Descrição**: Informações sobre a Eletro Store
 **Seções**:
 - Nossa história (com imagem)
 - Missão, visão e valores (3 cards)
@@ -344,4 +344,4 @@ Copie uma seção existente e customize o conteúdo
 
 ---
 
-**Eletrivolt Marketplace** | Desenvolvido em 2026
+**Eletro Store Marketplace** | Desenvolvido em 2026

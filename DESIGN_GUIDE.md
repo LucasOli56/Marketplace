@@ -1,4 +1,4 @@
-# 🎨 GUIA DE DESIGN - ELETRIVOLT
+# 🎨 GUIA DE DESIGN - ELETRO STORE
 
 ## Paleta de Cores
 
@@ -268,4 +268,4 @@ input:focus {
 
 ---
 
-**Eletrivolt Design System** | 2026
+**Eletro Store Design System** | 2026

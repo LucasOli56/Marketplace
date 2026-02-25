@@ -1,4 +1,4 @@
-# ✨ FEATURES E FUNCIONALIDADES - ELETRIVOLT
+# ✨ FEATURES E FUNCIONALIDADES - ELETRO STORE
 
 ## 🎯 CORE FEATURES
 
@@ -443,4 +443,4 @@ Início rápido com iteração para produção
 
 ---
 
-**Eletrivolt** - Marketplace Profissional | 2026
+**Eletro Store** - Marketplace Profissional | 2026

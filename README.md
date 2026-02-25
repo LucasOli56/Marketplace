@@ -1,10 +1,10 @@
-# 🚀 Eletrivolt - Marketplace de Eletrônicos
+# 🚀 Eletro Store - Marketplace de Eletrônicos
 
 Um marketplace completo e moderno de eletrônicos desenvolvido com HTML5, CSS3 e JavaScript puro.
 
 ## 📋 Visão Geral
 
-Eletrivolt é um marketplace fictício full-stack de eletrônicos que demonstra:
+Eletro Store é um marketplace fictício full-stack de eletrônicos que demonstra:
 - ✅ Design responsivo e moderno
 - ✅ Interface fluida e intuitiva
 - ✅ Funcionalidades completas de e-commerce
@@ -16,7 +16,7 @@ Eletrivolt é um marketplace fictício full-stack de eletrônicos que demonstra:
 ## 📁 Estrutura do Projeto
 
 ```
-Eletrivolt/
+Eletro Store/
 ├── index.html                 # Home page
 ├── produtos.html              # Catálogo de produtos
 ├── produto-detalhes.html      # Detalhes do produto
@@ -160,7 +160,7 @@ Edite o array `produtosDatabase` em `js/produtos.js`:
 ```
 
 ### Personalizar Textos
-- Logo e nome: Altere "Eletrivolt" e "⚡" em todas as páginas
+- Logo e nome: Altere "Eletro Store" e "⚡" em todas as páginas
 - Descrições: Edite textos diretamente no HTML
 - Emails/Telefones: `contato.html`
 
@@ -224,4 +224,4 @@ Projeto fictício para fins educacionais e demonstrativos.
 
 ---
 
-**Desenvolvido em 2026** | **Eletrivolt Marketplace**
+**Desenvolvido em 2026** | **Eletro Store Marketplace**

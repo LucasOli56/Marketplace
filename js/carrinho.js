@@ -1,5 +1,5 @@
 /* ============================================
-   ELETRIVOLT - GERENCIAMENTO DO CARRINHO
+   ELETRO STORE - GERENCIAMENTO DO CARRINHO
    ============================================ */
 
 class Carrinho {
@@ -208,7 +208,7 @@ function adicionarAoCarrinho(id, nome, preco, imagem, quantidade = 1) {
     nome,
     preco: parseFloat(preco),
     imagem,
-    descricao: 'Produto Eletrivolt',
+    descricao: 'Produto Eletro Store',
     quantidade: parseInt(quantidade)
   });
 }
