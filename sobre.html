@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre Nós - Eletrivolt</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Eletrivolt Logo" class="logo-icon" />
+          <span>Eletrivolt</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+          <li><a href="sobre.html" class="nav-link active">Sobre</a></li>
+          <li><a href="contato.html" class="nav-link">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Buscar produtos..."
+              data-search-input
+            />
+            <button type="button"><span class="material-icons">search</span></button>
+          </div>
+          <a href="minha-conta.html" class="nav-icon" title="Minha Conta"><span class="material-icons">account_circle</span></a>
+          <a href="carrinho.html" class="nav-icon" title="Carrinho">
+            <span class="material-icons">shopping_cart</span>
+            <span class="badge-count" style="display: none">0</span>
+          </a>
+          <button class="hamburger" data-search-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      style="
+        background: #fff;
+        color: white;
+        padding: 4rem 20px;
+        text-align: center;
+      "
+    >
+      <div class="container">
+        <h1
+          style="
+            color: var(--text-dark);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+          "
+        >
+          Sobre a Eletrivolt
+        </h1>
+        <p
+          style="
+            color: #323232;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+          "
+        >
+          Conheça a história por trás da maior marketplace de eletrônicos do
+          Brasil
+        </p>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="py-5">
+      <div class="container">
+        <div
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+          "
+        >
+          <div>
+            <h2>Nossa História</h2>
+            <p>
+              Fundada em 2020, a Eletrivolt nasceu com uma missão simples:
+              democratizar o acesso a eletrônicos de qualidade, oferecendo os
+              melhores preços do mercado com atendimento excepcional.
+            </p>
+            <p>
+              O que começou como uma pequena loja online em São Paulo, hoje é
+              referência nacional, com mais de 500 mil clientes satisfeitos e um
+              catálogo com mais de 10 mil produtos.
+            </p>
+            <p>
+              Nos comprometemos a oferecer não apenas produtos, mas uma
+              experiência de compra segura, rápida e confiável, onde cada
+              cliente é valorizado e respeitado.
+            </p>
+            <a href="produtos.html" class="btn btn-primary mt-3"
+              >Explorar Catálogo</a
+            >
+          </div>
+          <div
+            style="
+              background: linear-gradient(
+                135deg,
+                var(--primary-color) 0%,
+                var(--accent-color) 100%
+              );
+              height: 300px;
+              border-radius: 1rem;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: white;
+              font-size: 5rem;
+            "
+          >
+            📱
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSÃO, VISÃO, VALORES -->
+    <section class="py-5" style="background: var(--light-bg)">
+      <div class="container">
+        <h2 class="text-center mb-5">Nossos Pilares</h2>
+        <div class="grid grid-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 3rem; margin-bottom: 1rem">🎯</div>
+              <h4>Missão</h4>
+              <p>
+                Fornecer eletrônicos de qualidade com os melhores preços,
+                oferecendo uma experiência de compra segura e confiável a
+                milhares de clientes.
+              </p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 3rem; margin-bottom: 1rem">👁️</div>
+              <h4>Visão</h4>
+              <p>
+                Ser a marketplace de eletrônicos mais confiável e inovadora do
+                Brasil, superando as expectativas de nossos clientes todos os
+                dias.
+              </p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 3rem; margin-bottom: 1rem">💎</div>
+              <h4>Valores</h4>
+              <p>
+                Qualidade, transparência, integridade e excelência no
+                atendimento são os valores que guiam todas as nossas decisões e
+                ações.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Nossas Conquistas</h2>
+        <div class="grid grid-4">
+          <div class="text-center card">
+            <div class="card-body">
+              <h3
+                style="
+                  color: var(--primary-color);
+                  font-size: 2.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                500K+
+              </h3>
+              <p><strong>Clientes Satisfeitos</strong></p>
+            </div>
+          </div>
+          <div class="text-center card">
+            <div class="card-body">
+              <h3
+                style="
+                  color: var(--primary-color);
+                  font-size: 2.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                10K+
+              </h3>
+              <p><strong>Produtos Disponíveis</strong></p>
+            </div>
+          </div>
+          <div class="text-center card">
+            <div class="card-body">
+              <h3
+                style="
+                  color: var(--primary-color);
+                  font-size: 2.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                4.8/5
+              </h3>
+              <p><strong>Rating Médio</strong></p>
+            </div>
+          </div>
+          <div class="text-center card">
+            <div class="card-body">
+              <h3
+                style="
+                  color: var(--primary-color);
+                  font-size: 2.5rem;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                24h
+              </h3>
+              <p><strong>Suporte 24/7</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section class="py-5" style="background: var(--light-bg)">
+      <div class="container">
+        <h2 class="text-center mb-5">Nossa Equipe</h2>
+        <div class="grid grid-4">
+          <div class="card text-center">
+            <div
+              style="
+                height: 200px;
+                background: linear-gradient(
+                  135deg,
+                  var(--primary-color),
+                  var(--accent-color)
+                );
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 4rem;
+                color: white;
+              "
+            >
+              👤
+            </div>
+            <div class="card-body">
+              <h5>João Silva</h5>
+              <p class="text-muted" style="font-size: 0.9rem">CEO & Fundador</p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div
+              style="
+                height: 200px;
+                background: linear-gradient(
+                  135deg,
+                  var(--secondary-color),
+                  var(--primary-color)
+                );
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 4rem;
+                color: white;
+              "
+            >
+              👤
+            </div>
+            <div class="card-body">
+              <h5>Maria Santos</h5>
+              <p class="text-muted" style="font-size: 0.9rem">
+                Diretora de Operações
+              </p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div
+              style="
+                height: 200px;
+                background: linear-gradient(
+                  135deg,
+                  var(--accent-color),
+                  #ff9800
+                );
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 4rem;
+                color: white;
+              "
+            >
+              👤
+            </div>
+            <div class="card-body">
+              <h5>Pedro Costa</h5>
+              <p class="text-muted" style="font-size: 0.9rem">
+                Diretor de Tecnologia
+              </p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div
+              style="
+                height: 200px;
+                background: linear-gradient(135deg, #2ecc71, #27ae60);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 4rem;
+                color: white;
+              "
+            >
+              👤
+            </div>
+            <div class="card-body">
+              <h5>Ana Oliveira</h5>
+              <p class="text-muted" style="font-size: 0.9rem">
+                Gerente de Atendimento
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section
+      style="
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--secondary-color) 100%
+        );
+        color: white;
+        padding: 3rem 20px;
+        text-align: center;
+      "
+    >
+      <div class="container">
+        <h2 style="color: white; margin-bottom: 1rem">
+          Join the Eletrivolt Community
+        </h2>
+        <p
+          style="
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+          "
+        >
+          Junte-se a centenas de milhares de clientes satisfeitos
+        </p>
+        <a href="produtos.html" class="btn btn-accent btn-lg"
+          >Começar a Comprar</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img
+              src="images/logo.svg"
+              alt="Eletrivolt Logo"
+              class="footer-logo-icon"
+            />
+            <span>Eletrivolt</span>
+          </div>
+          <p>
+            Sua loja completa de eletrônicos de qualidade com os melhores preços
+            do mercado.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">yt</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Loja</h4>
+          <a href="produtos.html" class="footer-link">Produtos</a>
+          <a href="#" class="footer-link">Ofertas</a>
+          <a href="#" class="footer-link">Categorias</a>
+          <a href="#" class="footer-link">Novidades</a>
+        </div>
+        <div class="footer-section">
+          <h4>Ajuda</h4>
+          <a href="#" class="footer-link">Central de Ajuda</a>
+          <a href="#" class="footer-link">Rastrear Pedido</a>
+          <a href="#" class="footer-link">Devoluções</a>
+          <a href="contato.html" class="footer-link">Contato</a>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Receba ofertas exclusivas e novidades</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="seu@email.com" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p class="footer-copy">
+            &copy; 2026 Eletrivolt. Todos os direitos reservados.
+          </p>
+          <div class="footer-links-bottom">
+            <a href="#">Política de Privacidade</a>
+            <div class="separator"></div>
+            <a href="#">Termos de Uso</a>
+            <div class="separator"></div>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrinho.js"></script>
+  </body>
+</html>

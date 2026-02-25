@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minha Conta - Eletrivolt</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <style>
+      .tabs {
+        display: flex;
+        gap: 1rem;
+        border-bottom: 2px solid var(--border-color);
+        margin-bottom: 2rem;
+        flex-wrap: wrap;
+      }
+
+      .tab-button {
+        background: none;
+        border: none;
+        padding: 1rem;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        color: var(--text-light);
+        border-bottom: 3px solid transparent;
+        transition: var(--transition);
+        position: relative;
+        top: 2px;
+      }
+
+      .tab-button.ativo {
+        color: var(--primary-color);
+        border-bottom-color: var(--primary-color);
+      }
+
+      .tab-content {
+        display: none;
+      }
+
+      .tab-content.ativo {
+        display: block;
+        animation: fadeIn 0.3s ease-out;
+      }
+
+      .pedido-card {
+        border-left: 4px solid var(--primary-color);
+      }
+
+      @media (max-width: 768px) {
+        .tabs {
+          gap: 0.5rem;
+        }
+
+        .tab-button {
+          padding: 0.75rem 0.5rem;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Eletrivolt Logo" class="logo-icon" />
+          <span>Eletrivolt</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contato.html" class="nav-link">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Buscar produtos..."
+              data-search-input
+            />
+            <button type="button"><span class="material-icons">search</span></button>
+          </div>
+          <a href="minha-conta.html" class="nav-icon" title="Minha Conta"><span class="material-icons">account_circle</span></a>
+          <a href="carrinho.html" class="nav-icon" title="Carrinho">
+            <span class="material-icons">shopping_cart</span>
+            <span class="badge-count" style="display: none">0</span>
+          </a>
+          <button class="hamburger" data-search-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section style="background: #fff; color: white; padding: 2rem 20px">
+      <div class="container">
+        <h1 style="color: #323232; margin-bottom: 0">Minha Conta</h1>
+      </div>
+    </section>
+
+    <!-- CONTEÚDO CONTA -->
+    <section class="py-5">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 250px 1fr; gap: 2rem">
+          <!-- SIDEBAR -->
+          <aside>
+            <div class="card">
+              <div class="card-body text-center">
+                <div
+                  style="
+                    width: 80px;
+                    height: 80px;
+                    background: linear-gradient(
+                      135deg,
+                      var(--primary-color),
+                      var(--accent-color)
+                    );
+                    border-radius: 50%;
+                    margin: 0 auto 1rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 2.5rem;
+                    color: white;
+                  "
+                >
+                  👤
+                </div>
+                <h5>João Silva</h5>
+                <p class="text-muted" style="font-size: 0.9rem">
+                  joao@email.com
+                </p>
+                <hr />
+                <a
+                  href="#"
+                  class="btn btn-outline w-100"
+                  style="margin-bottom: 0.5rem"
+                  >Editar Perfil</a
+                >
+                <a
+                  href="#"
+                  class="btn btn-outline w-100"
+                  style="margin-bottom: 0.5rem"
+                  >Alterar Senha</a
+                >
+                <a href="#" class="btn btn-outline w-100">Sair</a>
+              </div>
+            </div>
+
+            <div class="card mt-3">
+              <div class="card-body">
+                <h5 style="margin-bottom: 1rem">Rápido Acesso</h5>
+                <a
+                  href="#"
+                  style="
+                    display: block;
+                    padding: 0.5rem 0;
+                    border-bottom: 1px solid var(--border-color);
+                    text-decoration: none;
+                  "
+                  >📦 Meus Pedidos</a
+                >
+                <a
+                  href="#"
+                  style="
+                    display: block;
+                    padding: 0.5rem 0;
+                    border-bottom: 1px solid var(--border-color);
+                    text-decoration: none;
+                  "
+                  >❤️ Favoritos</a
+                >
+                <a
+                  href="#"
+                  style="
+                    display: block;
+                    padding: 0.5rem 0;
+                    border-bottom: 1px solid var(--border-color);
+                    text-decoration: none;
+                  "
+                  >📋 Endereços</a
+                >
+                <a
+                  href="#"
+                  style="
+                    display: block;
+                    padding: 0.5rem 0;
+                    text-decoration: none;
+                  "
+                  >💳 Pagamentos</a
+                >
+              </div>
+            </div>
+          </aside>
+
+          <!-- CONTEÚDO -->
+          <div>
+            <!-- TABS -->
+            <div class="tabs">
+              <button
+                class="tab-button ativo"
+                onclick="abrirTab(event, 'pedidos')"
+              >
+                Meus Pedidos
+              </button>
+              <button class="tab-button" onclick="abrirTab(event, 'endereco')">
+                Endereços
+              </button>
+              <button class="tab-button" onclick="abrirTab(event, 'pagamento')">
+                Pagamentos
+              </button>
+              <button class="tab-button" onclick="abrirTab(event, 'favoritos')">
+                Favoritos
+              </button>
+            </div>
+
+            <!-- TAB PEDIDOS -->
+            <div id="pedidos" class="tab-content ativo">
+              <h3 class="mb-4">Meus Pedidos</h3>
+              <div class="card pedido-card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>#PED-2026-0001</h5>
+                      <p class="text-muted">22 de Fevereiro de 2026</p>
+                    </div>
+                    <div class="text-right">
+                      <p
+                        class="text-primary"
+                        style="font-weight: 700; font-size: 1.2rem"
+                      >
+                        R$ 3.500,00
+                      </p>
+                      <span class="badge badge-success">Entregue</span>
+                    </div>
+                  </div>
+                  <p class="text-muted mb-2">
+                    2 produtos - Entrega concluída em 24/02/2026
+                  </p>
+                  <button class="btn btn-sm btn-outline">Ver Detalhes</button>
+                </div>
+              </div>
+
+              <div class="card pedido-card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>#PED-2026-0002</h5>
+                      <p class="text-muted">20 de Fevereiro de 2026</p>
+                    </div>
+                    <div class="text-right">
+                      <p
+                        class="text-primary"
+                        style="font-weight: 700; font-size: 1.2rem"
+                      >
+                        R$ 1.200,00
+                      </p>
+                      <span class="badge badge-warning">em Trânsito</span>
+                    </div>
+                  </div>
+                  <p class="text-muted mb-2">1 produto - Saiu para entrega</p>
+                  <button class="btn btn-sm btn-primary">Rastrear</button>
+                </div>
+              </div>
+
+              <div class="card pedido-card">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>#PED-2026-0003</h5>
+                      <p class="text-muted">18 de Fevereiro de 2026</p>
+                    </div>
+                    <div class="text-right">
+                      <p
+                        class="text-primary"
+                        style="font-weight: 700; font-size: 1.2rem"
+                      >
+                        R$ 450,00
+                      </p>
+                      <span class="badge badge-info">Processando</span>
+                    </div>
+                  </div>
+                  <p class="text-muted mb-2">
+                    1 produto - Aguardando confirmação
+                  </p>
+                  <button class="btn btn-sm btn-outline">Ver Detalhes</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB ENDEREÇO -->
+            <div id="endereco" class="tab-content">
+              <h3 class="mb-4">Meus Endereços</h3>
+              <div class="card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>Endereço Principal</h5>
+                      <p class="text-muted">Rua das Flores, 123 - Apt. 456</p>
+                      <p class="text-muted">São Paulo, SP 01234-567</p>
+                    </div>
+                    <div>
+                      <span class="badge badge-primary">Padrão</span>
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 0.5rem">
+                    <button class="btn btn-sm btn-outline">Editar</button>
+                    <button class="btn btn-sm btn-outline">Remover</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>Endereço Secundário</h5>
+                      <p class="text-muted">Av. Paulista, 1000 - Sala 201</p>
+                      <p class="text-muted">São Paulo, SP 01310-100</p>
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 0.5rem">
+                    <button class="btn btn-sm btn-outline">Editar</button>
+                    <button class="btn btn-sm btn-outline">Remover</button>
+                  </div>
+                </div>
+              </div>
+
+              <button class="btn btn-primary" onclick="adicionarEndereco()">
+                + Adicionar Novo Endereço
+              </button>
+            </div>
+
+            <!-- TAB PAGAMENTO -->
+            <div id="pagamento" class="tab-content">
+              <h3 class="mb-4">Meus Métodos de Pagamento</h3>
+              <div class="card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>💳 Mastercard</h5>
+                      <p class="text-muted">•••• •••• •••• 4242</p>
+                      <p class="text-muted">Vencimento: 12/2027</p>
+                    </div>
+                    <div>
+                      <span class="badge badge-success">Verificado</span>
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 0.5rem">
+                    <button class="btn btn-sm btn-outline">Editar</button>
+                    <button class="btn btn-sm btn-outline">Remover</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card mb-3">
+                <div class="card-body">
+                  <div class="flex-between mb-2">
+                    <div>
+                      <h5>💳 Visa</h5>
+                      <p class="text-muted">•••• •••• •••• 5555</p>
+                      <p class="text-muted">Vencimento: 05/2025</p>
+                    </div>
+                    <div>
+                      <span class="badge badge-warning">Vencido</span>
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 0.5rem">
+                    <button class="btn btn-sm btn-outline">Editar</button>
+                    <button class="btn btn-sm btn-outline">Remover</button>
+                  </div>
+                </div>
+              </div>
+
+              <button class="btn btn-primary" onclick="adicionarCartao()">
+                + Adicionar Cartão
+              </button>
+            </div>
+
+            <!-- TAB FAVORITOS -->
+            <div id="favoritos" class="tab-content">
+              <h3 class="mb-4">Meus Produtos Favoritos</h3>
+              <div class="grid grid-4" data-produtos-favoritos>
+                <!-- Carregado pelo JavaScript -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img
+              src="images/logo.svg"
+              alt="Eletrivolt Logo"
+              class="footer-logo-icon"
+            />
+            <span>Eletrivolt</span>
+          </div>
+          <p>
+            Sua loja completa de eletrônicos de qualidade com os melhores preços
+            do mercado.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">yt</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Loja</h4>
+          <a href="produtos.html" class="footer-link">Produtos</a>
+          <a href="#" class="footer-link">Ofertas</a>
+          <a href="#" class="footer-link">Categorias</a>
+          <a href="#" class="footer-link">Novidades</a>
+        </div>
+        <div class="footer-section">
+          <h4>Ajuda</h4>
+          <a href="#" class="footer-link">Central de Ajuda</a>
+          <a href="#" class="footer-link">Rastrear Pedido</a>
+          <a href="#" class="footer-link">Devoluções</a>
+          <a href="contato.html" class="footer-link">Contato</a>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Receba ofertas exclusivas e novidades</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="seu@email.com" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p class="footer-copy">
+            &copy; 2026 Eletrivolt. Todos os direitos reservados.
+          </p>
+          <div class="footer-links-bottom">
+            <a href="#">Política de Privacidade</a>
+            <div class="separator"></div>
+            <a href="#">Termos de Uso</a>
+            <div class="separator"></div>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrinho.js"></script>
+    <script src="js/produtos.js"></script>
+    <script>
+      function abrirTab(evt, tabName) {
+        // Ocultar todos os tabs
+        const contents = document.querySelectorAll(".tab-content");
+        contents.forEach((content) => content.classList.remove("ativo"));
+
+        // Remover ativo dos botões
+        const buttons = document.querySelectorAll(".tab-button");
+        buttons.forEach((btn) => btn.classList.remove("ativo"));
+
+        // Mostrar tab selecionado
+        document.getElementById(tabName).classList.add("ativo");
+        evt.currentTarget.classList.add("ativo");
+      }
+
+      function adicionarEndereco() {
+        showNotification(
+          "Funcionalidade de adicionar endereço em desenvolvimento",
+          "info",
+        );
+      }
+
+      function adicionarCartao() {
+        showNotification(
+          "Funcionalidade de adicionar cartão em desenvolvimento",
+          "info",
+        );
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        // Renderizar produtos favoritos
+        const favoritos = gerenciadorProdutos.obterProdutos().slice(0, 4);
+        renderizarProdutos(
+          document.querySelector("[data-produtos-favoritos]"),
+          favoritos,
+        );
+      });
+    </script>
+  </body>
+</html>

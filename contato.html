@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Eletrivolt</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Eletrivolt Logo" class="logo-icon" />
+          <span>Eletrivolt</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contato.html" class="nav-link active">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Buscar produtos..."
+              data-search-input
+            />
+            <button type="button"><span class="material-icons">search</span></button>
+          </div>
+          <a href="minha-conta.html" class="nav-icon" title="Minha Conta"><span class="material-icons">account_circle</span></a>
+          <a href="carrinho.html" class="nav-icon" title="Carrinho">
+            <span class="material-icons">shopping_cart</span>
+            <span class="badge-count" style="display: none">0</span>
+          </a>
+          <button class="hamburger" data-search-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      style="
+        background: #fff;
+        color: white;
+        padding: 4rem 20px;
+        text-align: center;
+      "
+    >
+      <div class="container">
+        <h1
+          style="
+            color: var(--text-dark);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+          "
+        >
+          Entre em Contato
+        </h1>
+        <p style="color: #323232">
+          Estamos aqui para ajudar! Fale conosco através de qualquer um de
+          nossos canais
+        </p>
+      </div>
+    </section>
+
+    <!-- INFORMAÇÕES DE CONTATO -->
+    <section class="py-5">
+      <div class="container">
+        <div class="grid grid-3 mb-5">
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 2.5rem; margin-bottom: 1rem">📞</div>
+              <h4>Telefone</h4>
+              <p>
+                <a
+                  href="tel:+551133334444"
+                  style="color: var(--primary-color); font-weight: 600"
+                  >(11) 3333-4444</a
+                >
+              </p>
+              <p class="text-muted">Segunda a Sexta, 8h às 18h</p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 2.5rem; margin-bottom: 1rem">📧</div>
+              <h4>Email</h4>
+              <p>
+                <a
+                  href="mailto:suporte@eletrivolt.com.br"
+                  style="color: var(--primary-color); font-weight: 600"
+                  >suporte@eletrivolt.com.br</a
+                >
+              </p>
+              <p class="text-muted">Resposta em até 24h</p>
+            </div>
+          </div>
+          <div class="card text-center">
+            <div class="card-body">
+              <div style="font-size: 2.5rem; margin-bottom: 1rem">📍</div>
+              <h4>Localização</h4>
+              <p><strong>São Paulo, SP</strong></p>
+              <p class="text-muted">Brasil</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULÁRIO E MAPA -->
+    <section class="py-5" style="background: var(--light-bg)">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem">
+          <!-- FORMULÁRIO -->
+          <div>
+            <h2 class="mb-4">Envie uma Mensagem</h2>
+            <form onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="nome-contato">Nome Completo</label>
+                <input
+                  type="text"
+                  id="nome-contato"
+                  name="nome"
+                  data-validate="required"
+                  required
+                />
+                <div class="form-error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email-contato">Email</label>
+                <input
+                  type="email"
+                  id="email-contato"
+                  name="email"
+                  data-validate="required,email"
+                  required
+                />
+                <div class="form-error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="telefone-contato">Telefone</label>
+                <input
+                  type="tel"
+                  id="telefone-contato"
+                  name="telefone"
+                  data-validate="phone"
+                />
+                <div class="form-error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="assunto">Assunto</label>
+                <select
+                  id="assunto"
+                  name="assunto"
+                  data-validate="required"
+                  required
+                >
+                  <option value="">Selecione um assunto</option>
+                  <option value="pedido">Dúvida sobre Pedido</option>
+                  <option value="produto">Dúvida sobre Produto</option>
+                  <option value="devolucao">Devolução</option>
+                  <option value="reclamacao">Reclamação</option>
+                  <option value="sugestao">Sugestão</option>
+                  <option value="outro">Outro</option>
+                </select>
+                <div class="form-error"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  data-validate="required"
+                  required
+                ></textarea>
+                <div class="form-error"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Enviar Mensagem
+              </button>
+            </form>
+          </div>
+
+          <!-- INFORMAÇÕES ADICIONAIS -->
+          <div>
+            <h2 class="mb-4">Por que Contactar?</h2>
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 style="margin-bottom: 0.5rem">🔔 Dúvidas sobre Pedidos</h5>
+                <p class="text-muted" style="font-size: 0.9rem">
+                  Rastreie seu pedido, altere endereço de entrega ou consulte
+                  status.
+                </p>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 style="margin-bottom: 0.5rem">
+                  🛍️ Questões sobre Produtos
+                </h5>
+                <p class="text-muted" style="font-size: 0.9rem">
+                  Tire dúvidas sobre especificações, compatibilidade e
+                  disponibilidade.
+                </p>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 style="margin-bottom: 0.5rem">🔄 Devoluções e Trocas</h5>
+                <p class="text-muted" style="font-size: 0.9rem">
+                  Process de devolução rápido e seguro com reembolso garantido.
+                </p>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="card-body">
+                <h5 style="margin-bottom: 0.5rem">💬 Sugestões e Feedback</h5>
+                <p class="text-muted" style="font-size: 0.9rem">
+                  Sua opinião é importante! Nos ajude a melhorar continuamente.
+                </p>
+              </div>
+            </div>
+            <div class="alert alert-success">
+              <strong>Atendimento 24/7:</strong> Chat, email e telefone
+              disponíveis todos os dias
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Perguntas Frequentes</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h5>Como acompanho meu pedido?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Você receberá um email com o código de rastreamento. Pode
+                acompanhar em tempo real através do link fornecido ou da seção
+                "Meus Pedidos" na sua conta.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h5>Qual é o prazo de entrega?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Entrega em 24 horas nos grandes centros. Para outras
+                localidades, consulte a taxa de frete no checkout. Não há envio
+                aos fins de semana.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h5>Posso devolver um produto?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Sim! Temos 30 dias de garantia de satisfação. Qualquer dúvida,
+                entre em contato conosco que resolvemos rapidamente.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h5>Quais são os métodos de pagamento?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Aceitamos cartão de crédito, boleto bancário, Pix e
+                transferência bancária com parcelamento em até 12 vezes.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h5>Como faço uma reclamação?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Use o formulário acima selecionando "Reclamação" como assunto,
+                ou envie um email para suporte@eletrivolt.com.br
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h5>Como funciona a garantia?</h5>
+            </div>
+            <div class="card-body">
+              <p>
+                Todos os nossos produtos têm garantia de 1 ano contra defeitos.
+                Também oferecemos proteção adicional em compras específicas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img
+              src="images/logo.svg"
+              alt="Eletrivolt Logo"
+              class="footer-logo-icon"
+            />
+            <span>Eletrivolt</span>
+          </div>
+          <p>
+            Sua loja completa de eletrônicos de qualidade com os melhores preços
+            do mercado.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">yt</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Loja</h4>
+          <a href="produtos.html" class="footer-link">Produtos</a>
+          <a href="#" class="footer-link">Ofertas</a>
+          <a href="#" class="footer-link">Categorias</a>
+          <a href="#" class="footer-link">Novidades</a>
+        </div>
+        <div class="footer-section">
+          <h4>Ajuda</h4>
+          <a href="#" class="footer-link">Central de Ajuda</a>
+          <a href="#" class="footer-link">Rastrear Pedido</a>
+          <a href="#" class="footer-link">Devoluções</a>
+          <a href="contato.html" class="footer-link">Contato</a>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Receba ofertas exclusivas e novidades</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="seu@email.com" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p class="footer-copy">
+            &copy; 2026 Eletrivolt. Todos os direitos reservados.
+          </p>
+          <div class="footer-links-bottom">
+            <a href="#">Política de Privacidade</a>
+            <div class="separator"></div>
+            <a href="#">Termos de Uso</a>
+            <div class="separator"></div>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrinho.js"></script>
+  </body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Produto - Eletrivolt</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  <style>
+    .galeria-imagens {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .imagem-principal {
+      width: 100%;
+      height: 400px;
+      background: var(--light-bg);
+      border-radius: 0.75rem;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem-principal img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .imagens-menores {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+      gap: 0.5rem;
+    }
+
+    .imagem-miniatura {
+      width: 100%;
+      height: 80px;
+      background: var(--light-bg);
+      border-radius: 0.5rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .imagem-miniatura:hover,
+    .imagem-miniatura.ativa {
+      border-color: var(--primary-color);
+    }
+
+    .imagem-miniatura img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .especificacoes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    .especificacao-item {
+      padding: 1rem;
+      background: var(--light-bg);
+      border-radius: 0.5rem;
+      border-left: 3px solid var(--primary-color);
+    }
+
+    .especificacao-item strong {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--text-dark);
+    }
+
+    .especificacao-item span {
+      color: var(--text-light);
+    }
+
+    .avaliacao-item {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .avaliacao-item:last-child {
+      border-bottom: none;
+    }
+
+    .avaliacao-avatar {
+      width: 50px;
+      height: 50px;
+      background: var(--light-bg);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+
+    .avaliacao-conteudo {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      .imagem-principal {
+        height: 250px;
+      }
+
+      .especificacoes {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Eletrivolt Logo" class="logo-icon">
+        <span>Eletrivolt</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+        <li><a href="contato.html" class="nav-link">Contato</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Buscar produtos..." data-search-input>
+          <button type="button"><span class="material-icons">search</span></button>
+        </div>
+        <a href="minha-conta.html" class="nav-icon" title="Minha Conta"><span class="material-icons">account_circle</span></a>
+        <a href="carrinho.html" class="nav-icon" title="Carrinho">
+          <span class="material-icons">shopping_cart</span>
+          <span class="badge-count" style="display: none;">0</span>
+        </a>
+        <button class="hamburger" data-search-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <section class="py-3" style="background: var(--light-bg);">
+    <div class="container">
+      <a href="index.html">Home</a> / 
+      <a href="produtos.html">Produtos</a> / 
+      <span id="breadcrumb-produto" class="text-muted">Produto</span>
+    </div>
+  </section>
+
+  <!-- PRODUTO DETALHES -->
+  <section class="py-5">
+    <div class="container">
+      <div id="produto-detalhes-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+        <!-- Carregado pelo JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS RELACIONADOS -->
+  <section class="py-5" style="background: var(--light-bg);">
+    <div class="container">
+      <h2 class="mb-5">Produtos Relacionados</h2>
+      <div class="grid grid-4" data-produtos-relacionados>
+        <!-- Carregado pelo JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section footer-about">
+        <div class="footer-logo">
+          <img src="images/logo.svg" alt="Eletrivolt Logo" class="footer-logo-icon">
+          <span>Eletrivolt</span>
+        </div>
+        <p>Sua loja completa de eletrônicos de qualidade com os melhores preços do mercado.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">yt</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Loja</h4>
+        <a href="produtos.html" class="footer-link">Produtos</a>
+        <a href="#" class="footer-link">Ofertas</a>
+        <a href="#" class="footer-link">Categorias</a>
+        <a href="#" class="footer-link">Novidades</a>
+      </div>
+      <div class="footer-section">
+        <h4>Ajuda</h4>
+        <a href="#" class="footer-link">Central de Ajuda</a>
+        <a href="#" class="footer-link">Rastrear Pedido</a>
+        <a href="#" class="footer-link">Devoluções</a>
+        <a href="contato.html" class="footer-link">Contato</a>
+      </div>
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Receba ofertas exclusivas e novidades</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="seu@email.com" required>
+          <button type="submit">Inscrever</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <p class="footer-copy">&copy; 2026 Eletrivolt. Todos os direitos reservados.</p>
+        <div class="footer-links-bottom">
+          <a href="#">Política de Privacidade</a>
+          <div class="separator"></div>
+          <a href="#">Termos de Uso</a>
+          <div class="separator"></div>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/carrinho.js"></script>
+  <script src="js/produtos.js"></script>
+  <script>
+    // Obter ID do produto da URL
+    const params = new URLSearchParams(window.location.search);
+    const produtoId = parseInt(params.get('id'));
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const produto = gerenciadorProdutos.obterProduto(produtoId);
+
+      if (!produto) {
+        document.getElementById('produto-detalhes-container').innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 3rem 0;">
+            <p class="text-danger">Produto não encontrado</p>
+            <a href="produtos.html" class="btn btn-primary mt-3">Voltar aos Produtos</a>
+          </div>
+        `;
+        return;
+      }
+
+      // Atualizar breadcrumb
+      document.getElementById('breadcrumb-produto').textContent = produto.nome;
+
+      // Renderizar detalhes do produto
+      const desconto = gerenciadorProdutos.obterDesconto(produto.precoOriginal, produto.preco);
+      const container = document.getElementById('produto-detalhes-container');
+
+      container.innerHTML = `
+        <div class="galeria-imagens">
+          <div class="imagem-principal">
+            <img id="imagem-principal" src="${produto.imagem}" alt="${produto.nome}">
+          </div>
+          <div class="imagens-menores">
+            <div class="imagem-miniatura ativa">
+              <img src="${produto.imagem}" alt="${produto.nome}">
+            </div>
+            <div class="imagem-miniatura">
+              <img src="${produto.imagem}" alt="${produto.nome}">
+            </div>
+            <div class="imagem-miniatura">
+              <img src="${produto.imagem}" alt="${produto.nome}">
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex-between mb-3">
+            <div>
+              <h1>${produto.nome}</h1>
+              <div class="flex-center" style="justify-content: flex-start; gap: 1rem; margin-bottom: 1rem;">
+                <span style="color: var(--accent-color); font-weight: 700; font-size: 1.1rem;">★ ${produto.rating}</span>
+                <span class="text-muted">(${produto.reviews} avaliações)</span>
+                <span class="badge badge-success">Em Estoque</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding: 1.5rem; background: var(--light-bg); border-radius: 0.75rem; margin-bottom: 2rem;">
+            <div style="display: flex; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem;">
+              <span style="font-size: 2.5rem; font-weight: 700; color: var(--primary-color);">
+                ${formatCurrency(produto.preco)}
+              </span>
+              ${produto.precoOriginal > produto.preco ? `
+                <span style="text-decoration: line-through; color: var(--text-light);">
+                  ${formatCurrency(produto.precoOriginal)}
+                </span>
+                <span class="badge badge-danger">-${desconto}%</span>
+              ` : ''}
+            </div>
+            <p class="text-muted">Economize ${formatCurrency(produto.precoOriginal - produto.preco)}</p>
+          </div>
+
+          <div class="flex-col" style="gap: 0.75rem; margin-bottom: 2rem;">
+            <div class="flex" style="gap: 0.5rem;">
+              <label style="font-weight: 600;">Quantidade:</label>
+              <input type="number" id="quantidade" value="1" min="1" max="${produto.estoque}" style="width: 80px; padding: 0.5rem;">
+              <span class="text-muted">${produto.estoque} disponíveis</span>
+            </div>
+          </div>
+
+          <div class="flex-col" style="gap: 0.75rem; margin-bottom: 2rem;">
+            <button class="btn btn-primary btn-lg w-100" onclick="adicionarAoCarrinho(${produto.id}, '${produto.nome}', ${produto.preco}, '${produto.imagem}', document.getElementById('quantidade').value)">
+              Adicionar ao Carrinho
+            </button>
+            <button class="btn btn-outline btn-lg w-100">
+              ❤️ Adicionar à Wishlist
+            </button>
+          </div>
+
+          <div style="padding: 1rem; background: var(--light-bg); border-radius: 0.5rem; margin-bottom: 2rem;">
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center;">
+              <div>
+                <div style="font-size: 1.5rem; margin-bottom: 0.25rem;">🚚</div>
+                <p style="font-size: 0.85rem;">Frete R$ 15</p>
+              </div>
+              <div>
+                <div style="font-size: 1.5rem; margin-bottom: 0.25rem;">🔄</div>
+                <p style="font-size: 0.85rem;">Devolução em 30 dias</p>
+              </div>
+              <div>
+                <div style="font-size: 1.5rem; margin-bottom: 0.25rem;">✅</div>
+                <p style="font-size: 0.85rem;">Garantia 1 ano</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h5>Especificações Técnicas</h5>
+              <div class="especificacoes">
+                ${Object.entries(produto.especificacoes).map(([chave, valor]) => `
+                  <div class="especificacao-item">
+                    <strong>${chave.replace(/_/g, ' ').toUpperCase()}</strong>
+                    <span>${valor}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <h4>Descrição do Produto</h4>
+            <p>${produto.descricao}</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <h4>Avaliações de Clientes</h4>
+            <div class="avaliacao-item">
+              <div class="avaliacao-avatar">JS</div>
+              <div class="avaliacao-conteudo">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                  <strong>João Silva</strong>
+                  <span style="color: var(--accent-color);">★★★★★</span>
+                </div>
+                <p style="font-size: 0.9rem;">"Excelente produto! Superou minhas expectativas, entrega rápida e embalagem perfeita."</p>
+              </div>
+            </div>
+            <div class="avaliacao-item">
+              <div class="avaliacao-avatar">MS</div>
+              <div class="avaliacao-conteudo">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                  <strong>Maria Santos</strong>
+                  <span style="color: var(--accent-color);">★★★★☆</span>
+                </div>
+                <p style="font-size: 0.9rem;">"Bom custo-benefício, produto conforme descrito. Recomendo!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Renderizar produtos relacionados
+      const relacionados = gerenciadorProdutos.obterProdutos().slice(0, 4);
+      renderizarProdutos(document.querySelector('[data-produtos-relacionados]'), relacionados);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrinho - Eletrivolt</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Eletrivolt Logo" class="logo-icon" />
+          <span>Eletrivolt</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contato.html" class="nav-link">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Buscar produtos..."
+              data-search-input
+            />
+            <button type="button"><span class="material-icons">search</span></button>
+          </div>
+          <a href="minha-conta.html" class="nav-icon" title="Minha Conta"><span class="material-icons">account_circle</span></a>
+          <a href="carrinho.html" class="nav-icon" title="Carrinho">
+            <span class="material-icons">shopping_cart</span>
+            <span class="badge-count" style="display: none">0</span>
+          </a>
+          <button class="hamburger" data-search-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      style="
+        background: #fff;
+        color: white;
+        padding: 2rem 20px;
+        text-align: center;
+      "
+    >
+      <div class="container">
+        <h1 style="color: #323232; margin-bottom: 0">Seu Carrinho</h1>
+      </div>
+    </section>
+
+    <!-- CONTEÚDO CARRINHO -->
+    <section class="py-5">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 350px; gap: 2rem">
+          <!-- LISTA DE PRODUTOS -->
+          <div data-carrinho-items>
+            <div class="text-center py-5">
+              <p class="text-muted mb-3">Seu carrinho está vazio</p>
+              <a href="produtos.html" class="btn btn-primary"
+                >Continuar Comprando</a
+              >
+            </div>
+          </div>
+
+          <!-- RESUMO -->
+          <div data-carrinho-resumo>
+            <!-- Carregado pelo JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUTOS SUGERIDOS -->
+    <section class="py-5" style="background: var(--light-bg)">
+      <div class="container">
+        <h2 class="mb-5">Talvez você goste também</h2>
+        <div class="grid grid-4" data-produtos-sugeridos>
+          <!-- Carregado pelo JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img
+              src="images/logo.svg"
+              alt="Eletrivolt Logo"
+              class="footer-logo-icon"
+            />
+            <span>Eletrivolt</span>
+          </div>
+          <p>
+            Sua loja completa de eletrônicos de qualidade com os melhores preços
+            do mercado.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">𝕏</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">yt</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Loja</h4>
+          <a href="produtos.html" class="footer-link">Produtos</a>
+          <a href="#" class="footer-link">Ofertas</a>
+          <a href="#" class="footer-link">Categorias</a>
+          <a href="#" class="footer-link">Novidades</a>
+        </div>
+        <div class="footer-section">
+          <h4>Ajuda</h4>
+          <a href="#" class="footer-link">Central de Ajuda</a>
+          <a href="#" class="footer-link">Rastrear Pedido</a>
+          <a href="#" class="footer-link">Devoluções</a>
+          <a href="contato.html" class="footer-link">Contato</a>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Receba ofertas exclusivas e novidades</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="seu@email.com" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p class="footer-copy">
+            &copy; 2026 Eletrivolt. Todos os direitos reservados.
+          </p>
+          <div class="footer-links-bottom">
+            <a href="#">Política de Privacidade</a>
+            <div class="separator"></div>
+            <a href="#">Termos de Uso</a>
+            <div class="separator"></div>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrinho.js"></script>
+    <script src="js/produtos.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Renderizar produtos sugeridos
+        const sugeridos = gerenciadorProdutos.obterProdutos().slice(0, 4);
+        renderizarProdutos(
+          document.querySelector("[data-produtos-sugeridos]"),
+          sugeridos,
+        );
+      });
+    </script>
+  </body>
+</html>
